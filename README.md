@@ -50,3 +50,7 @@ pip install -r requirements.txt
 streamlit run terahir/main.py
 ```
 Open your browser at `http://localhost:8501`.
+
+## License
+
+MIT; see [LICENSE](LICENSE).
